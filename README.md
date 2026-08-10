@@ -2,6 +2,7 @@
 
 > An autonomous multi-agent research system that searches the web, analyzes relevant sources, generates a structured research report, and critically reviews its own output.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-red?style=for-the-badge&logo=streamlit)](https://ai-research-agent-mtr8kuej3b6ugpxsbzb87g.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.12+-blue?style=for-the-badge&logo=python)](https://www.python.org/)
 [![LangChain](https://img.shields.io/badge/LangChain-Agentic-blue?style=for-the-badge)](https://www.langchain.com/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-App-red?style=for-the-badge&logo=streamlit)](https://streamlit.io/)
@@ -397,7 +398,10 @@ For high-stakes research, information should always be independently verified.
 * **Research Export** — Support additional formats such as PDF, Markdown, DOCX, and JSON.
 
 ---
+## Demo
 
+Live Application: [AI Research Agent](https://ai-research-agent-mtr8kuej3b6ugpxsbzb87g.streamlit.app/)
+---
 
 ## Author
 

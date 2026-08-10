@@ -1,0 +1,19 @@
+# Streamlit UI
+streamlit
+
+# LangChain
+langchain
+langchain-core
+
+# Google Gemini
+langchain-google-genai
+
+# Tavily Web Search
+tavily-python
+
+# Web Scraping
+requests
+beautifulsoup4
+
+# Environment Variables
+python-dotenv

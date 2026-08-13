@@ -45,6 +45,10 @@ Final Research Report
 Each stage has a specific responsibility. The goal is to make the research process more structured, observable, and modular.
 
 ---
+## Demo
+
+Live Application: [AI Research Agent](https://ai-research-agent-mtr8kuej3b6ugpxsbzb87g.streamlit.app/)
+---
 
 ## Example Topics
 
@@ -397,10 +401,6 @@ For high-stakes research, information should always be independently verified.
 * **Streaming** — Display agent responses and intermediate reasoning/status updates progressively.
 * **Research Export** — Support additional formats such as PDF, Markdown, DOCX, and JSON.
 
----
-## Demo
-
-Live Application: [AI Research Agent](https://ai-research-agent-mtr8kuej3b6ugpxsbzb87g.streamlit.app/)
 ---
 
 ## Author
